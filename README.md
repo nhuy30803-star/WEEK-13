@@ -1,4 +1,4 @@
-# Week 14: SMS Spam Detection Project
+# Week 13: SMS Spam Detection Project
 
 ## Project Overview
 This project focuses on detecting spam messages in SMS data using Machine Learning techniques. It is part of the "Detection" project series.
